@@ -1,6 +1,5 @@
 🖐️ Hand Finger Counter App
 
-
 An AI-powered Streamlit web app that attempts to count the number of fingers raised from an uploaded hand image.
 Built using YOLOv8 for object detection and Streamlit for an interactive UI.
 
